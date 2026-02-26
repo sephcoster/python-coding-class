@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# SQLite database (student progress — local only)
+*.db
+*.db-wal
+*.db-shm
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Legacy progress file
+.progress.json
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/

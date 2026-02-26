@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🐍 Python Coding Class</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+  <!-- ── First-time name entry modal ──────────────────────────────── -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-box">
+      <div class="modal-logo">🐍</div>
+      <h1>Python Coding Class</h1>
+      <p class="modal-sub">Learn Python by building real programs</p>
+      <ul class="modal-bullets">
+        <li>10 lessons covering Python basics</li>
+        <li>Compare Scratch blocks to Python code</li>
+        <li>Hands-on coding exercises with instant feedback</li>
+        <li>Your progress is saved automatically</li>
+      </ul>
+      <div class="modal-input-row">
+        <input type="text" id="name-input" placeholder="What's your name?" maxlength="40" autocomplete="off">
+        <button id="start-btn">Let's get coding →</button>
+      </div>
+      <p id="modal-error" class="modal-error hidden">Please enter your name to continue.</p>
+    </div>
+  </div>
+
+  <!-- ── Profile selector ──────────────────────────────────────────── -->
+  <div id="profile-selector" class="modal hidden">
+    <div class="modal-box profile-selector-box">
+      <div class="modal-logo">🐍</div>
+      <h1>Who's coding today?</h1>
+      <div id="profile-grid"></div>
+      <div id="add-profile-area">
+        <button id="add-profile-btn" class="btn-add-profile">+ Add student</button>
+        <div id="add-profile-form" class="hidden">
+          <div class="modal-input-row" style="margin-top:12px">
+            <input type="text" id="new-profile-name" placeholder="Student's name" maxlength="40" autocomplete="off">
+            <button id="create-profile-btn">Add →</button>
+          </div>
+          <p id="add-profile-error" class="modal-error hidden">Please enter a name.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── App shell ────────────────────────────────────────────────── -->
+  <div id="app" class="hidden">
+
+    <header id="header">
+      <span class="header-logo">🐍 Python Coding Class</span>
+      <div class="header-right">
+        <button id="switch-user-btn" class="user-chip hidden" title="Switch student">
+          <span id="header-avatar" class="header-avatar"></span>
+          <span id="header-name"></span>
+          <span class="user-chip-caret">▾</span>
+        </button>
+        <button id="reset-btn" class="btn-ghost" title="Reset progress for this student">↺ Reset</button>
+      </div>
+    </header>
+
+    <div class="layout">
+
+      <nav id="sidebar">
+        <div id="lesson-list"></div>
+        <div id="progress-wrap">
+          <div id="progress-bar"><div id="progress-fill"></div></div>
+          <div id="progress-label"></div>
+        </div>
+      </nav>
+
+      <main id="content">
+        <div id="lesson-content">
+          <div class="welcome-screen">
+            <div class="welcome-icon">🐍</div>
+            <h2>Welcome!</h2>
+            <p>Choose a lesson from the sidebar to get started.</p>
+          </div>
+        </div>
+      </main>
+
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
